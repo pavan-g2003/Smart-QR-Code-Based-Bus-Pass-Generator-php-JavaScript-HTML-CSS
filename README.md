@@ -1,9 +1,10 @@
-# Smart-QR-Code-Based-Bus-Pass-Generator-php-JavaScript-HTML-CSS
+# Modern Transport
+A transport system which uses a new type of passes for faster identification of passengers. The passess contain QR codes. Each passenger
+or say traveller is given a unique QR code which is identified by the app given to the ticket collector or a bus
+conductor.
 
+### Requirements
+- A PHP server as there are connections with database. I used XAMPP server with MySQL database. The database must contain the tables and feilds mentioned in the php files.
+- Web Cam is required as it has to scan the qr code.
 
-• Designed and developed a Smart QR Code-Based Bus Pass Generator to streamline public transportation access and verification. 
-
-• Utilized PHP for backend logic and database management, with HTML, CSS, and JavaScript for a responsive and user-friendly
-frontend interface. 
-
-• Integrated dynamic QR code generation for secure, tamper-proof digital bus passes linked to user credentials and travel details
+The scanner and the generator used in this project were made using [QR Code api](http://goqr.me/api). Huge shoot-out for that!
